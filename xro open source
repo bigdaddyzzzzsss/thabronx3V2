@@ -1,0 +1,3905 @@
+    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end    RunService.RenderStepped:Connect(function()
+        if not highlightEnabled then return end
+        local target = GetFovTarget(_G.FovCircle, _G.SilentAimPart)
+        if target and target.Character then
+            if currentTarget ~= target then
+                currentTarget = target
+                HighlightInstance.Parent = game:GetService("CoreGui")
+                HighlightInstance.Adornee = target.Character
+            end
+        else
+            if currentTarget then
+                HighlightInstance.Parent = nil
+                currentTarget = nil
+            end
+        end
+    end)
+end
